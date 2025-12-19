@@ -1,0 +1,101 @@
+.home-container {
+  display: flex;
+  flex-direction: column; 
+  gap: 40px; 
+  padding: 20px;
+}
+
+/* Horizontal carousel for each section */
+
+.carousel-container {
+  overflow-x: auto;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+}
+
+
+.carousel {
+  display: flex;
+  gap: 20px;
+}
+
+.carousel::-webkit-scrollbar {
+  height: 8px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+  background-color: #4da3ff;
+  border-radius: 4px;
+}
+
+
+.movie-card {
+  flex: 0 0 auto;
+  width: 200px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+
+/* Grid for movie cards */
+.movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+  }
+
+
+/* page responsive */
+@media (max-width: 1024px) {
+  .home-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+
+  .filter-panel {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+/* section */
+
+.hero-section,
+.grid-section,
+.recommend-section {
+  margin-bottom: 60px; background: linear-gradient(
+    to right,
+    rgba(30, 144, 255, 0.15),
+    transparent
+  );
+  border-radius: 16px;
+  padding: 30px 20px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1E90FF; 
+}
+
+
+.section-title-gradient {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #1E90FF, #00BFFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+section {
+  padding: 20px 0;
+}
+
+
+

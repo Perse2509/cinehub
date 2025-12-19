@@ -1,0 +1,50 @@
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 40px;
+  width: 100%;
+}
+
+
+.trending-card {
+  text-align: center;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.trending-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.trending-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.trending-card p {
+  margin: 5px 0;
+}
+
+.trending-title {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.trending-year {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.trending-header {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
