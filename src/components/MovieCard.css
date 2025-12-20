@@ -28,7 +28,7 @@
   position: relative;
   border-radius: 12px;
   overflow: hidden;
-  transition: transform 0.35s ease, box-shadow 0.35s ease;background:#0F172A;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;background:#0F172A;width:180px;flex-shrink:0;
 }
 
 .movie-card img {
@@ -105,4 +105,11 @@
 .heart-btn.liked {
   color: #ff2e63;
 }
+
+@media (max-width: 768px) {
+  .movie-card {
+    width: 140px;
+  }
+}
+
 
