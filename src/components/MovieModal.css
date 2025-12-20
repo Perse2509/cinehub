@@ -17,9 +17,12 @@
   max-width: 900px;
   border-radius: 12px;
   padding: 20px;
-  position: relative;
+  position: fixed;
   box-shadow: 0 0 40px rgba(30, 144, 255, 0.4);
   position:relative;
+  align-items:center;
+  justify-content:center;
+  z-index:999;
 }
 
 .modal-close {
