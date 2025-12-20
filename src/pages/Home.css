@@ -10,15 +10,13 @@
 .carousel-container {
   overflow-x: auto;
   padding: 10px 0;
-  scroll-behavior: smooth;-webkit-overflow-scrolling:touch;
-
-
+  scroll-behavior: smooth;
 }
 
 
 .carousel {
   display: flex;
-  gap: 20px;padding:10px 0;
+  gap: 20px;
 }
 
 .carousel::-webkit-scrollbar {
@@ -27,7 +25,7 @@
 
 .carousel::-webkit-scrollbar-thumb {
   background-color: #4da3ff;
-  border-radius: 4px;display:none;
+  border-radius: 4px;
 }
 
 
@@ -98,6 +96,7 @@
 section {
   padding: 20px 0;
 }
+
 
 
 
